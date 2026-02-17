@@ -1,0 +1,7052 @@
+[
+  {
+    "query": "Generate a short meeting summary email to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a task delegation.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a follow-up email to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short reminder email to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short thank-you email to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a external partnership pitch.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short internal update to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise follow-up email addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a intro email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a onboarding email to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a feedback summary with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a feature announcement with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick reminder email for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick task delegation for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured thank-you email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short onboarding email to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a apology email to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a bug report with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a internal update.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a external partnership pitch to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick meeting summary email for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a apology email including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a feature announcement to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a internal update with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a deadline extension including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a task delegation including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured external partnership pitch.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured follow-up email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a task delegation with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a bug report to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite feedback request for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured deadline extension.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a internal update to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick feedback summary for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a feature announcement.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick feature announcement for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured meeting summary email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured reminder email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise meeting summary email addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise feedback summary addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a deadline extension to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a feedback summary to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a task delegation to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite intro email for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a feedback request to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite deadline extension for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a reminder email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick deadline extension for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a thank-you email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a external partnership pitch to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured intro email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a deadline extension with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a re-engagement email to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite bug report for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite thank-you email for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a product inquiry.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a thank-you email to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite external partnership pitch for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite meeting summary email for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a onboarding email with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short feedback summary to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a feedback summary including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a onboarding email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a meeting summary email to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a reminder email including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a feedback request to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured project update.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a intro email to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a re-engagement email including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a meeting summary email to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a feature announcement including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a re-engagement email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise external partnership pitch addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise task delegation addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a project update.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a external partnership pitch including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite product inquiry for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured task delegation.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite project update for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short intro email to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a deadline extension.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise feedback request addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a onboarding email including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick thank-you email for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a reminder email to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a bug report to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise thank-you email addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured onboarding email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short follow-up email to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short re-engagement email to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick external partnership pitch for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short feedback request to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a feedback request including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a meeting summary email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a follow-up email to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a intro email with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a internal update to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a apology email with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a task delegation to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a project update including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured product inquiry.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a deadline extension to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a project update to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise internal update addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick internal update for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite reminder email for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise product inquiry addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a intro email including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a status report.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a feedback summary.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a thank-you email including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick onboarding email for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a thank-you email to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise deadline extension addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a reminder email with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a bug report.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured internal update.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick follow-up email for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short product inquiry to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite re-engagement email for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured bug report.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a thank-you email with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short external partnership pitch to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need a well-structured re-engagement email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a meeting summary email with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a feature announcement to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise project update addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite feature announcement for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite task delegation for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a follow-up email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise feature announcement addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short bug report to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a onboarding email to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise re-engagement email addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a internal update including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a product inquiry to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Please write a bug report including some context.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a follow-up email with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short task delegation to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a intro email to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you prepare a product inquiry with a professional tone?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a feedback request.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you draft a status report to the team?",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise onboarding email addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Generate a short project update to inform the team.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Write a quick status report for our client.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Send a concise reminder email addressing our latest meeting.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "I need an email template for a apology email.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Help me write a product inquiry to send to stakeholders.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Compose a polite follow-up email for the product lead.",
+    "agents_required": [
+      "tool"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on feature prioritization from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What conclusion did I reach about code generation during our previous chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I express any concern related to feature debates earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about framework comparisons. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What conclusion did I reach about agent architecture during our previous chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about past questions yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about follow-up tasks yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe feature debates in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I express any concern related to user concerns earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about meeting notes. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I express any concern related to tool usage earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about feature debates. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about tool usage yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on project decisions from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on code generation from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about framework comparisons yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe last discussion in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding LLM fine-tuning?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe previous suggestions in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I express any concern related to feature prioritization earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my suggestion related to agent architecture last time?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What conclusion did I reach about meeting notes during our previous chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on prompt design from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What feedback did I give about user concerns last week?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you remind me what I said about time-based recalls earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I express any concern related to previous suggestions earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on replies given from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding replies given?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you remind me what I said about agent architecture earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe time-based recalls in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you remind me what I said about past questions earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding tool usage?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding code generation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe feature prioritization in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe meeting notes in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about past questions. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding follow-up tasks?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What feedback did I give about framework comparisons last week?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding past questions?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my suggestion related to feature debates last time?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on feature debates from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on previous suggestions from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe tool usage in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe past questions in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about replies given yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on past questions from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe framework comparisons in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about agent architecture yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you remind me what I said about user concerns earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding previous suggestions?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my suggestion related to LLM fine-tuning last time?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about last discussion yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you remind me what I said about tool usage earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about previous suggestions yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about roadmap alignment yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about LLM fine-tuning. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What conclusion did I reach about framework comparisons during our previous chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about time-based recalls. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What feedback did I give about previous suggestions last week?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What feedback did I give about roadmap alignment last week?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What conclusion did I reach about feature prioritization during our previous chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on roadmap alignment from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about time-based recalls yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about LLM fine-tuning yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding time-based recalls?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about feature prioritization yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my suggestion related to framework comparisons last time?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I express any concern related to meeting notes earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about meeting notes yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you remind me what I said about follow-up tasks earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my suggestion related to previous suggestions last time?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding meeting notes?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What feedback did I give about meeting notes last week?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding project decisions?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What feedback did I give about project decisions last week?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I express any concern related to follow-up tasks earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about user concerns yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my suggestion related to past questions last time?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you remind me what I said about feature debates earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What conclusion did I reach about tool usage during our previous chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my last question regarding framework comparisons?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I express any concern related to code generation earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about tool usage. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What feedback did I give about feature prioritization last week?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What conclusion did I reach about time-based recalls during our previous chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on tool usage from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about agent architecture. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about replies given. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What feedback did I give about time-based recalls last week?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my suggestion related to replies given last time?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already mention anything about code generation yesterday?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on LLM fine-tuning from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my suggestion related to code generation last time?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you remind me what I said about replies given earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What conclusion did I reach about last discussion during our previous chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I express any concern related to LLM fine-tuning earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my suggestion related to project decisions last time?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about project decisions. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about code generation. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What conclusion did I reach about prompt design during our previous chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I think we talked about previous suggestions. Can you show me what I said?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What conclusion did I reach about replies given during our previous chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on last discussion from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Could you retrieve my thoughts on agent architecture from before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe roadmap alignment in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What was my suggestion related to prompt design last time?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "How did I describe LLM fine-tuning in our last conversation?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Pull the message where I mentioned task routing logic.",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Bring back our last conversation regarding embedding strategy.",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you fetch our previous discussion on embedding strategy?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What did I mention about memory retention during our earlier talks?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Have I already formed an opinion on knowledge sources in this context?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Was chatbot performance something I brought up in a recent chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What did I mention about conversation formatting during our earlier talks?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Bring back our last conversation regarding planner decisions.",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Bring back our last conversation regarding memory retention.",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you recall what I previously said about memory retention?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you recall what I previously said about chat history?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already share thoughts about API integration before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already share thoughts about vector database choice before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you recall what I previously said about streaming context?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already share thoughts about prompt history before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Was CrewAI vs LangGraph something I brought up in a recent chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Was turn memory something I brought up in a recent chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Bring back our last conversation regarding prompt history.",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Pull the message where I mentioned conversation formatting.",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What did I decide about prompt history earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What did I mention about chat history during our earlier talks?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What did I mention about summary recall during our earlier talks?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Was response style something I brought up in a recent chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Pull the message where I mentioned memory retention.",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Have I already formed an opinion on API integration in this context?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you fetch our previous discussion on response style?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What did I mention about streaming context during our earlier talks?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "What did I decide about memory retention earlier?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Was embedding strategy something I brought up in a recent chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Bring back our last conversation regarding hallucination detection.",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already share thoughts about knowledge sources before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you recall what I previously said about task routing logic?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Have I already formed an opinion on hallucination detection in this context?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Bring back our last conversation regarding response style.",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already share thoughts about chatbot performance before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you fetch our previous discussion on vector database choice?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you recall what I previously said about summary recall?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Was summary recall something I brought up in a recent chat?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Have I already formed an opinion on conversation formatting in this context?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already share thoughts about streaming context before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Can you fetch our previous discussion on task routing logic?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Did I already share thoughts about CrewAI vs LangGraph before?",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "Show me the memory related to streaming context from a past session.",
+    "agents_required": [
+      "memory"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on reinforcement learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you show me recent developments in reinforcement learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on synthetic data training.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on chain-of-thought prompting lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to synthetic data training?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on quantization techniques?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on synthetic data training?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to self-supervised learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on chain-of-thought prompting.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in neural network interpretability this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on diffusion models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you show me recent developments in low-rank adaptation?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on contrastive learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you show me recent developments in self-supervised learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to instruction tuning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on self-supervised learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on low-rank adaptation lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in graph neural networks.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about synthetic data training?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on neural network interpretability.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on agent simulation lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in reinforcement learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on graph neural networks lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in quantization techniques.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to federated learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on quantization techniques.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about retrieval-augmented generation?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in transformer models this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on transformer models.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on low-rank adaptation.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in LLM safety this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you show me recent developments in chain-of-thought prompting?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on agent simulation.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on graph neural networks.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you show me recent developments in LLM safety?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on quantization techniques.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on scaling laws in LLMs lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on graph neural networks?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on agent simulation.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in diffusion models.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about federated learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on transformer models lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about LLM safety?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about LLM safety?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in self-supervised learning this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in vision-language models.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to transformer models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to vision-language models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you show me recent developments in neural network interpretability?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to agent simulation?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on retrieval-augmented generation lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in graph neural networks this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about vision-language models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you show me recent developments in transformer models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on diffusion models lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in chain-of-thought prompting this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on contrastive learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on reinforcement learning lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about transformer models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about neural network interpretability?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in synthetic data training.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about instruction tuning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on continual learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about diffusion models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in LLM safety.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on instruction tuning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in federated learning this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on multimodal learning lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about continual learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about graph neural networks?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about agent simulation?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on diffusion models.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on multimodal learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about scaling laws in LLMs?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in low-rank adaptation.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to scaling laws in LLMs?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on federated learning lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on graph neural networks.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on vision-language models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about self-supervised learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on low-rank adaptation?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on federated learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in instruction tuning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on chain-of-thought prompting.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in instruction tuning this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about contrastive learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about contrastive learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on chain-of-thought prompting?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on synthetic data training lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on retrieval-augmented generation.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in multimodal learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in continual learning this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in synthetic data training this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you show me recent developments in continual learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about self-supervised learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on multimodal learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on federated learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you show me recent developments in multimodal learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to continual learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about vision-language models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on federated learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to contrastive learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about reinforcement learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you show me recent developments in quantization techniques?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about diffusion models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in continual learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on scaling laws in LLMs.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on instruction tuning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to graph neural networks?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on neural network interpretability.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on vision-language models.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about chain-of-thought prompting?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about neural network interpretability?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to low-rank adaptation?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in self-supervised learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in vision-language models this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in federated learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to neural network interpretability?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on self-supervised learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on self-supervised learning lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about quantization techniques?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on vision-language models.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on multimodal learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find me new publications on LLM safety.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to reinforcement learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in contrastive learning this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to retrieval-augmented generation?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to chain-of-thought prompting?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on scaling laws in LLMs?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on synthetic data training.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in low-rank adaptation this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about chain-of-thought prompting?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on contrastive learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about quantization techniques?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What\u2019s trending in Arxiv related to diffusion models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on contrastive learning lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about agent simulation?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Which researchers are publishing work on continual learning lately?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about continual learning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about low-rank adaptation?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in multimodal learning this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I want to explore the most recent Arxiv studies on continual learning.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about instruction tuning?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Are there any new Arxiv papers about synthetic data training?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Give me insights from recent research in chain-of-thought prompting.",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What are the latest research findings on transformer models?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about scaling laws in LLMs?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in reinforcement learning this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "What does the current research say about graph neural networks?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Any interesting breakthroughs in agent simulation this year?",
+    "agents_required": [
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you resend my feedback to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you resend my feedback for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you resend my feedback to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you resend my feedback to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you resend my feedback to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you resend my feedback for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you resend my feedback to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you resend my feedback for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you resend my feedback to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you resend my feedback to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you convert my last idea into an email to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you convert my last idea into an email for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you convert my last idea into an email to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you convert my last idea into an email to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you convert my last idea into an email to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you convert my last idea into an email for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you convert my last idea into an email to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you convert my last idea into an email for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you convert my last idea into an email to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you convert my last idea into an email to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you summarize and email what I said to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you summarize and email what I said for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you summarize and email what I said to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you summarize and email what I said to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you summarize and email what I said to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you summarize and email what I said for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you summarize and email what I said to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you summarize and email what I said for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you summarize and email what I said to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you summarize and email what I said to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you turn our earlier chat into a message to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you turn our earlier chat into a message for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you turn our earlier chat into a message to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you turn our earlier chat into a message to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you turn our earlier chat into a message to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you turn our earlier chat into a message for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you turn our earlier chat into a message to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you turn our earlier chat into a message for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you turn our earlier chat into a message to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you turn our earlier chat into a message to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you use my previous response for a new email to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you use my previous response for a new email for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you use my previous response for a new email to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you use my previous response for a new email to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you use my previous response for a new email to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you use my previous response for a new email for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you use my previous response for a new email to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you use my previous response for a new email for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you use my previous response for a new email to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you use my previous response for a new email to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you follow up with my last input to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you follow up with my last input for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you follow up with my last input to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you follow up with my last input to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you follow up with my last input to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you follow up with my last input for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you follow up with my last input to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you follow up with my last input for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you follow up with my last input to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you follow up with my last input to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you rephrase my earlier thoughts and email to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you rephrase my earlier thoughts and email for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you rephrase my earlier thoughts and email to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you rephrase my earlier thoughts and email to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you rephrase my earlier thoughts and email to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you rephrase my earlier thoughts and email for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you rephrase my earlier thoughts and email to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you rephrase my earlier thoughts and email for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you rephrase my earlier thoughts and email to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you rephrase my earlier thoughts and email to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you share my conclusion via email to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you share my conclusion via email for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you share my conclusion via email to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you share my conclusion via email to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you share my conclusion via email to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you share my conclusion via email for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you share my conclusion via email to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you share my conclusion via email for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you share my conclusion via email to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you share my conclusion via email to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you transform my note into an outreach email to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you transform my note into an outreach email for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you transform my note into an outreach email to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you transform my note into an outreach email to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you transform my note into an outreach email to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you transform my note into an outreach email for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you transform my note into an outreach email to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you transform my note into an outreach email for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you transform my note into an outreach email to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you transform my note into an outreach email to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you email my point from before to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you email my point from before for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you email my point from before to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you email my point from before to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you email my point from before to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you email my point from before for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you email my point from before to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you email my point from before for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you email my point from before to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you email my point from before to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to resend my feedback to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to resend my feedback for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to resend my feedback to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to resend my feedback to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to resend my feedback to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to resend my feedback for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to resend my feedback to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to resend my feedback for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to resend my feedback to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to resend my feedback to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to convert my last idea into an email to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to convert my last idea into an email for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to convert my last idea into an email to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to convert my last idea into an email to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to convert my last idea into an email to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to convert my last idea into an email for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to convert my last idea into an email to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to convert my last idea into an email for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to convert my last idea into an email to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to convert my last idea into an email to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to summarize and email what I said to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to summarize and email what I said for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to summarize and email what I said to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to summarize and email what I said to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to summarize and email what I said to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to summarize and email what I said for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to summarize and email what I said to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to summarize and email what I said for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to summarize and email what I said to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to summarize and email what I said to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to turn our earlier chat into a message to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to turn our earlier chat into a message for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to turn our earlier chat into a message to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to turn our earlier chat into a message to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to turn our earlier chat into a message to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to turn our earlier chat into a message for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to turn our earlier chat into a message to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to turn our earlier chat into a message for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to turn our earlier chat into a message to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to turn our earlier chat into a message to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to use my previous response for a new email to the client?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to use my previous response for a new email for the team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to use my previous response for a new email to our lead engineer?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to use my previous response for a new email to stakeholders?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to use my previous response for a new email to marketing?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to use my previous response for a new email for our partner?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to use my previous response for a new email to the design team?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to use my previous response for a new email for legal review?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to use my previous response for a new email to product management?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "I'd like to use my previous response for a new email to customer support?",
+    "agents_required": [
+      "memory",
+      "tool"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on transformer scaling?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about self-supervised techniques, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned language model safety in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned self-supervised techniques in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on diffusion model applications, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about diffusion model applications, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about semantic search methods, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on long-context retrieval, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about reinforcement learning methods to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on semantic search methods to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on knowledge grounding?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on few-shot learning, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on diffusion model applications?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on multimodal architectures to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about diffusion model applications earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about knowledge grounding earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about toolformer logic earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on zero-shot generalization, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about dataset filtering to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about neural compression strategies earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about chain-of-thought reasoning, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned vision-language fusion in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on vision-language fusion?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned knowledge grounding in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing retriever reranking before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on continual training?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about neural compression strategies, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about transformer scaling, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about retriever reranking to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about vision-language fusion.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about transformer scaling, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned long-context retrieval in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned LoRA fine-tuning in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on dataset filtering to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned toolformer logic in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on explainability in deep models?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about toolformer logic to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned dataset filtering in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about self-supervised techniques to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about transformer scaling.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about language model safety to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about multimodal architectures earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on explainability in deep models to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about chain-of-thought reasoning.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on language model safety, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about dataset filtering.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned retriever reranking in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing LoRA fine-tuning before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about zero-shot generalization, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on dataset filtering?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about self-supervised techniques.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on multimodal architectures?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about knowledge grounding, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on knowledge grounding, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned neural compression strategies in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on reinforcement learning methods, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on retriever reranking to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about reinforcement learning methods, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on diffusion model applications to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on transformer scaling to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing explainability in deep models before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing few-shot learning before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about multimodal architectures, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about continual training to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about reinforcement learning methods.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about explainability in deep models, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about few-shot learning, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on long-context retrieval?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on self-supervised techniques?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about explainability in deep models.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned diffusion model applications in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on LoRA fine-tuning, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about explainability in deep models, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on self-supervised techniques to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about transformer scaling to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on reinforcement learning methods to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about multimodal architectures to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing dataset filtering before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on retriever reranking, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned explainability in deep models in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about neural compression strategies to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing zero-shot generalization before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about long-context retrieval to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about chain-of-thought reasoning to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on few-shot learning to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing long-context retrieval before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about long-context retrieval earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about continual training.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about multimodal architectures, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned zero-shot generalization in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on vision-language fusion to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about toolformer logic.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about retriever reranking earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on chain-of-thought reasoning, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about LoRA fine-tuning to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing language model safety before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on chain-of-thought reasoning?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing reinforcement learning methods before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on continual training to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about zero-shot generalization, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing knowledge grounding before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about reinforcement learning methods earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned continual training in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about continual training, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about vision-language fusion, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on LoRA fine-tuning to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about few-shot learning earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about continual training, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing vision-language fusion before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on multimodal architectures, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about neural compression strategies.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about semantic search methods, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about multimodal architectures.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on self-supervised techniques, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on continual training, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about semantic search methods earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about knowledge grounding to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about retriever reranking, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing neural compression strategies before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing semantic search methods before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I mentioned transformer scaling in a past conversation \u2014 pull recent studies from Arxiv.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about reinforcement learning methods, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "From our prior chat about dataset filtering, what\u2019s new in the research community?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on retriever reranking?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Link our past discussion on knowledge grounding to current research papers.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about few-shot learning to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about transformer scaling earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about retriever reranking.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on explainability in deep models, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about dataset filtering earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about self-supervised techniques, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about self-supervised techniques earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on toolformer logic, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about zero-shot generalization.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on LoRA fine-tuning?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about semantic search methods to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about explainability in deep models earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about LoRA fine-tuning earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on neural compression strategies, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "We talked about continual training earlier. Can you find related research on Arxiv?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing toolformer logic before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I remember discussing multimodal architectures before \u2014 any recent work published?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on language model safety?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on transformer scaling, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said about LoRA fine-tuning, what new papers can we look at?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about explainability in deep models to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Referencing my last thoughts on vision-language fusion, show me the latest Arxiv findings.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Can you retrieve papers connected to our previous chat on few-shot learning?",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use our earlier discussion about diffusion model applications to find relevant publications.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull research insights from Arxiv that relate to what I said about long-context retrieval.",
+    "agents_required": [
+      "memory",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in LLM safety techniques.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on few-shot prompting strategies and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on scaling laws and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about RAG systems.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on explainability tools in LLMs and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on transformer variants and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on vision-language pretraining from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on scaling laws and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on self-supervised learning advancements from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about few-shot prompting strategies.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on agent collaboration in AI into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about latest papers on semantic search.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about instruction tuning.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on chain-of-thought reasoning into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on scaling laws.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on transformer variants and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on quantization methods and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on transformer variants and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on diffusion model benchmarks and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on quantization methods from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about self-supervised learning advancements.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on RAG systems and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in data curation strategies.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on diffusion model benchmarks from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on chain-of-thought reasoning and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in chain-of-thought reasoning.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in multi-agent coordination.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on vision-language pretraining.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on explainability tools in LLMs from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on latest papers on semantic search into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on agent collaboration in AI and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on AI model distillation and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about explainability tools in LLMs.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on chain-of-thought reasoning.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on scaling laws from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on few-shot prompting strategies and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in RAG systems.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on multi-agent coordination and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on agent collaboration in AI and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on vision-language pretraining and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on few-shot prompting strategies from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about explainability tools in LLMs.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on data curation strategies.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on AI model distillation.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on low-rank adaptation into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on diffusion model benchmarks and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on latest papers on semantic search.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about AI model distillation.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in scaling laws.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about transformer variants.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on few-shot prompting strategies and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in agent collaboration in AI.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on instruction tuning and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on few-shot prompting strategies.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on chain-of-thought reasoning from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on multi-agent coordination.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about RAG systems.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on quantization methods into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on instruction tuning from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about data curation strategies.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on diffusion model benchmarks from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on diffusion model benchmarks into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about latest papers on semantic search.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about self-supervised learning advancements.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on data curation strategies into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on neural architecture search from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in few-shot prompting strategies.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in latest papers on semantic search.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on latest papers on semantic search and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on latest papers on semantic search from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on LLM safety techniques and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on explainability tools in LLMs and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on LLM safety techniques from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on LLM safety techniques and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on low-rank adaptation from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on explainability tools in LLMs into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about Arxiv insights on synthetic datasets.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on agent collaboration in AI from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on AI model distillation and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about neural architecture search.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about agent collaboration in AI.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on instruction tuning and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about LLM safety techniques.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on multi-agent coordination and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on neural architecture search into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on neural architecture search from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about vision-language pretraining.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on AI model distillation from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about AI model distillation.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on AI model distillation and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on low-rank adaptation.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on multi-agent coordination and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on latest papers on semantic search and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on explainability tools in LLMs.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on self-supervised learning advancements and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about chain-of-thought reasoning.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on Arxiv insights on synthetic datasets and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about instruction tuning.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on neural architecture search and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in self-supervised learning advancements.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on vision-language pretraining and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on scaling laws from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on low-rank adaptation and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about Arxiv insights on synthetic datasets.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in explainability tools in LLMs.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on transformer variants.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on vision-language pretraining into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on Arxiv insights on synthetic datasets and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on AI model distillation into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about scaling laws.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on multi-agent coordination from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on Arxiv insights on synthetic datasets from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on transformer variants from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on few-shot prompting strategies into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on self-supervised learning advancements from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on instruction tuning from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on data curation strategies and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on agent collaboration in AI from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on chain-of-thought reasoning and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a briefing email based on Arxiv insights about multi-agent coordination.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on self-supervised learning advancements into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about agent collaboration in AI.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on multi-agent coordination from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in diffusion model benchmarks.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find new Arxiv work on neural architecture search and draft a message to the product lead.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on few-shot prompting strategies from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on AI model distillation from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on Arxiv insights on synthetic datasets.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on neural architecture search and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Email the research team with highlights on LLM safety techniques from recent Arxiv papers.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on data curation strategies from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in quantization methods.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on data curation strategies and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about diffusion model benchmarks.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on instruction tuning and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on quantization methods and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on quantization methods and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about LLM safety techniques.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about few-shot prompting strategies.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about quantization methods.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Turn Arxiv updates on RAG systems into a newsletter email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on LLM safety techniques and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Compose an email summarizing the latest Arxiv work on self-supervised learning advancements.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on chain-of-thought reasoning from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on low-rank adaptation and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Summarize new studies on RAG systems from Arxiv and prepare an outreach email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Find recent Arxiv research on vision-language pretraining and draft an email update to the team.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Write an internal email explaining Arxiv trends in instruction tuning.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Generate a research summary on data curation strategies and share it with stakeholders via email.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Send a formal email update based on Arxiv findings about transformer variants.",
+    "agents_required": [
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on prompt engineering best practices, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on multimodal model benchmarks, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on RAG pipeline enhancements earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on task routing in multi-agent setups, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about tool-use grounding in AI, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on multimodal model benchmarks and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about semantic search, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on LoRA fine-tuning efficiency with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on dataset bias reduction and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on LoRA fine-tuning efficiency, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about graph transformers, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about RAG pipeline enhancements, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about autonomous agent evaluation, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about training stability techniques, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on tool-use grounding in AI with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about active retrieval strategies, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about prompt engineering best practices, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on vision-language alignment, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about graph transformers, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on low-compute model performance, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on training stability techniques, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about task routing in multi-agent setups, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about dataset bias reduction, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on LLM risk mitigation, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on scaling strategies for instruction tuning earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on prompt engineering best practices, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about long-context model compression, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on RAG pipeline enhancements, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about dataset bias reduction, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on LLM risk mitigation earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on semantic search earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on dataset bias reduction with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on streaming RAG systems with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on graph transformers, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on multimodal model benchmarks using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on vision-language alignment earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on LLM risk mitigation and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about LLM risk mitigation, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on semantic search using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about long-context model compression, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on streaming RAG systems, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on semantic search with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on vision-language alignment, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on LLM risk mitigation using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about tool-use grounding in AI, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about LoRA fine-tuning efficiency, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about prompt engineering best practices, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on zero-shot chain-of-thought prompting and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on graph transformers with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on dataset bias reduction, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about low-compute model performance, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on RAG pipeline enhancements using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on neural reasoning in LLMs with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on long-context model compression with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on scaling strategies for instruction tuning and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on dataset bias reduction earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on prompt engineering best practices, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on LoRA fine-tuning efficiency using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about scaling strategies for instruction tuning, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about zero-shot chain-of-thought prompting, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on zero-shot chain-of-thought prompting, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about vision-language alignment, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on LoRA fine-tuning efficiency earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about zero-shot chain-of-thought prompting, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on graph transformers, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on task routing in multi-agent setups with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on dataset bias reduction, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on multimodal model benchmarks earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on low-compute model performance, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on task routing in multi-agent setups, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on task routing in multi-agent setups earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on scaling strategies for instruction tuning, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about LoRA fine-tuning efficiency, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about active retrieval strategies, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on RAG pipeline enhancements, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on semantic search, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on active retrieval strategies with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on semantic search and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on zero-shot chain-of-thought prompting using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on graph transformers using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on tool-use grounding in AI using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on streaming RAG systems, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on autonomous agent evaluation, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about tool-use grounding in AI, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on graph transformers, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on dataset bias reduction, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about dataset bias reduction, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on scaling strategies for instruction tuning with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on training stability techniques earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about zero-shot chain-of-thought prompting, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on prompt engineering best practices with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on scaling strategies for instruction tuning, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on streaming RAG systems, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about neural reasoning in LLMs, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on prompt engineering best practices using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about multimodal model benchmarks, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on semantic search, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about graph transformers, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about semantic search, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about neural reasoning in LLMs, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on training stability techniques, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about streaming RAG systems, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about multimodal model benchmarks, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about autonomous agent evaluation, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about RAG pipeline enhancements, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on graph transformers and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on neural reasoning in LLMs, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about vision-language alignment, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on LoRA fine-tuning efficiency, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on low-compute model performance using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on streaming RAG systems earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about task routing in multi-agent setups, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on zero-shot chain-of-thought prompting with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on LLM risk mitigation with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on autonomous agent evaluation with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on active retrieval strategies using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on tool-use grounding in AI, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on graph transformers earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on active retrieval strategies earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about training stability techniques, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about LLM risk mitigation, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on low-compute model performance and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on LoRA fine-tuning efficiency and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on multimodal model benchmarks, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on RAG pipeline enhancements and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on zero-shot chain-of-thought prompting, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on vision-language alignment, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about LoRA fine-tuning efficiency, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on low-compute model performance, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on active retrieval strategies, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on autonomous agent evaluation, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on autonomous agent evaluation and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Combine what I mentioned before on RAG pipeline enhancements with new research and send a professional email.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on low-compute model performance earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about autonomous agent evaluation, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on vision-language alignment and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on long-context model compression, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "I shared thoughts on neural reasoning in LLMs earlier \u2014 find papers and convert everything into an internal update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on neural reasoning in LLMs using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about neural reasoning in LLMs, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Pull from what I said about prompt engineering best practices, fetch Arxiv findings, and create an email briefing.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about LLM risk mitigation, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about low-compute model performance, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my prior thoughts on neural reasoning in LLMs, fetch current Arxiv research, and generate an email to the team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Recall our earlier discussion on LoRA fine-tuning efficiency, get latest Arxiv insights, and send them to our stakeholders.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Draft a knowledge-sharing email on training stability techniques using my previous input and new Arxiv publications.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Based on what I said earlier about multimodal model benchmarks, find related Arxiv papers and draft an email update.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Use my past discussion on training stability techniques and Arxiv data to write a concise email summary.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Using my past notes on LLM risk mitigation, summarize relevant papers and email them to the product team.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  },
+  {
+    "query": "Revisit what I said about task routing in multi-agent setups, retrieve new studies, and prepare an email message.",
+    "agents_required": [
+      "memory",
+      "tool",
+      "knowledge"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+# Core Python
+python-dotenv
+crewai
+litellm
+sentence-transformers
+faiss-cpu
+qdrant-client
+requests
+numpy
+feedparser
+pandas
